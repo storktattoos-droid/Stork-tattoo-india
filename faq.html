@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>FAQ | Stork Tattoo India</title>
+<meta name="description" content="Frequently asked questions about tattoos.">
+<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<!--NAVBAR-->
+
+
+  <nav class="navbar">
+  <div class="brand">
+    <img src="https://res.cloudinary.com/donipkohh/image/upload/v1769349043/stork_tattoo_logo_hgqg8x.png" alt="Logo">
+    <div class="brand-text">
+      <strong>STORK</strong> TATTOO INDIA
+    </div>
+  </div>
+
+  <!-- Desktop Menu -->
+  <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="faq.html">FAQ</a>
+    <a href="aftercare.html">Aftercare</a>
+    <a href="hygiene.html">Hygiene</a>
+    <a href="artists.html">Artists</a>
+    <a href="index.html#booking" class="cta">Book Now</a>
+    
+   
+    
+  
+  </div>
+
+  <!-- Hamburger -->
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</nav>
+
+<!-- Mobile Slide Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-header">
+    <span>Menu</span>
+    <button onclick="toggleMenu()">✕</button>
+  </div>
+
+  
+   <a href="index.html#booking" class="mobile-book">Book Now</a>
+
+  <a href="index.html">Home</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="faq.html">FAQ</a>
+  <a href="aftercare.html">Aftercare</a>
+  <a href="hygiene.html">Hygiene</a>
+  <a href="artists.html">Artists</a>
+</div>
+
+
+<section class="page-section">
+  <div class="page-container">
+    <h1>Frequently Asked Questions</h1>
+
+   <div class="page-content">
+  <h3>Does getting a tattoo hurt?</h3>
+  <p>Pain varies depending on placement and tolerance.</p>
+
+  <h3>How much does a tattoo cost?</h3>
+  <p>Pricing depends on size, detail, and design.</p>
+
+  <h3>Is it safe?</h3>
+  <p>Yes. We follow strict hygiene protocols.</p>
+</div>
+
+  </div>
+</section>
+
+<script>
+  const hamburger = document.getElementById("hamburger");
+  const navMenu = document.getElementById("navMenu");
+
+  hamburger.addEventListener("click", () => {
+    hamburger.classList.toggle("active");
+    navMenu.classList.toggle("active");
+  });
+
+function toggleMenu(){
+  document.getElementById("mobileMenu").classList.toggle("active");
+}
+
+</script>
+
+
+
+<!--FOOTER -->
+<footer class="site-footer">
+
+  <div class="footer-grid">
+
+    <!-- BRAND / STUDIO INFO -->
+    <div class="footer-col">
+      <h3>Stork Tattoo India</h3>
+      <p>
+        Stork Tattoo India is a premium tattoo studio dedicated to
+        custom, meaningful tattoos crafted with precision, hygiene,
+        and artistic integrity.
+      </p>
+
+      <p class="footer-contact">
+        📞 +91 70212 41735<br>
+        ✉️ storktattoostudio@gmail.com
+      </p>
+
+      <p class="footer-address">
+        📍 Mumbai, Maharashtra, India
+      </p>
+
+      <p class="footer-timing">
+        <strong>Studio Timings</strong><br>
+        All Days: 10:00 AM – 9:00 PM
+      </p>
+    </div>
+
+    <!-- TATTOO STYLES -->
+    <div class="footer-col">
+      <h4>Tattoo Styles</h4>
+      <ul>
+        <li>Realism Tattoos</li>
+        <li>Black & Grey Tattoos</li>
+        <li>Fine Line Tattoos</li>
+        <li>Minimal Tattoos</li>
+        <li>Mandala Tattoos</li>
+        <li>Cover-Up Tattoos</li>
+        <li>Religious Tattoos</li>
+        <li>Custom Design Tattoos</li>
+      </ul>
+    </div>
+
+    <!-- ARTISTS -->
+    <div class="footer-col">
+      <h4>Our Artists</h4>
+      <ul>
+        <li>Founder - Ankit Nathbhanjan</li>
+        <li> Sujit Yadav </li>
+        <li><a href="artists.html">View Artist Portfolio</a></li>
+      </ul>
+    </div>
+
+    <!-- IMPORTANT LINKS -->
+    <div class="footer-col">
+      <h4>Important Links</h4>
+      <ul>
+        <li><a href="gallery.html">Tattoo Gallery</a></li>
+        <li><a href="faq.html">FAQs</a></li>
+        <li><a href="aftercare.html">Tattoo Aftercare</a></li>
+        <li><a href="hygiene.html">Hygiene & Safety</a></li>
+        <li><a href="#booking">Book a Consultation</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms & Conditions</a></li>
+
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- FOOTER BOTTOM -->
+  <div class="footer-bottom">
+    <p>© 2025 Stork Tattoo India. All Rights Reserved.</p>
+
+   
+
+</footer>
+
+
+
+<footer>© 2025 Stork Tattoo India</footer>
+
+
+
+</body>
+</html>

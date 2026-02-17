@@ -1,0 +1,94 @@
+body{
+  margin:0;
+  background:#000;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+/* SLIDER CONTAINER */
+.piercing-slider{
+  position:relative;
+  width:100%;
+  height:420px;
+  overflow:hidden;
+}
+
+/* SLIDES */
+.slider{
+  height:100%;
+  position:relative;
+}
+
+.slide{
+  position:absolute;
+  inset:0;
+  background-size:cover;
+  background-position:center;
+  opacity:0;
+  transition:opacity 1s ease-in-out;
+}
+
+/* DARK OVERLAY */
+.slide::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+    to right,
+    rgba(0,0,0,.75),
+    rgba(0,0,0,.2)
+  );
+}
+
+.slide.active{
+  opacity:1;
+  z-index:1;
+}
+
+/* TEXT */
+.slide-content{
+  position:absolute;
+  left:8%;
+  bottom:30%;
+  z-index:2;
+  color:#fff;
+}
+
+.slide-content h2{
+  font-size:42px;
+  margin-bottom:10px;
+}
+
+.slide-content p{
+  font-size:18px;
+  opacity:.85;
+}
+
+/* DOTS */
+.slider-dots{
+  position:absolute;
+  bottom:20px;
+  width:100%;
+  text-align:center;
+  z-index:5;
+}
+
+.dot{
+  display:inline-block;
+  width:10px;
+  height:10px;
+  margin:0 6px;
+  border-radius:50%;
+  background:#777;
+  cursor:pointer;
+}
+
+.dot.active{
+  background:#e04b1a;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .piercing-slider{height:300px}
+  .slide-content h2{font-size:26px}
+  .slide-content p{font-size:14px}
+}
